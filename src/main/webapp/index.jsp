@@ -18,14 +18,14 @@
 					<div class="mb-3">
 						<label for="exampleInputEmail1" class="form-label">Usuario</label>
 						<input type="text" class="form-control" id="exampleInputEmail1"
-							name="Usuario" required />
+							name="usuario" required />
 					</div>
 					<!-- Fin de usuario -->
 					<!-- Password -->
 					<div class="mb-3">
 						<label for="exampleInputPassword1" class="form-label">ingresa
 							tu Password</label> <input type="password" class="form-control"
-							id="exampleInputPassword1" name="Password" required />
+							id="exampleInputPassword1" name="password" required />
 					</div>
 					<!-- Fin de Password -->
 					<!-- boton -->

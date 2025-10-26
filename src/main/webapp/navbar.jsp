@@ -34,7 +34,7 @@
 					Bienvenidxs<span class="fw-bold text-capitalize">${sessionScope.usuario}</span>
 				</p>
 
-				<form action="" method="">
+				<form action="logout" method="post">
 					<button class="btn btn-outline-danger" type="submit">Cerrar
 						Sesión</button>
 				</form>
